@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <title>IFC Viewer</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/three@0.150.1/build/three.min.js"></script>
+  <script src="https://unpkg.com/three@0.150.1/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://unpkg.com/web-ifc@0.0.46/web-ifc-api.js"></script>
+  <script src="https://unpkg.com/web-ifc-three@0.0.46/IFCLoader.js"></script>
+  <script src="https://unpkg.com/papaparse@5.4.1/papaparse.min.js"></script>
+</head>
+
+<body>
+  <div id="top-bar">
+    <label>IFC laden: <input type="file" id="ifc-input" accept=".ifc" /></label>
+    <label>CSV laden: <input type="file" id="csv-input" accept=".csv" /></label>
+    <button id="reset-camera">Reset camera</button>
+  </div>
+
+  <div id="viewer-container"></div>
+
+  <div id="side-panel">
+    <h3>Element info</h3>
+    <pre id="props">Geen selectie.</pre>
+
+    <h3>CSV data</h3>
+    <pre id="csv-data">Geen CSV geladen.</pre>
+  </div>
+
+  <script src="viewer.js"></script>
+</body>
+</html>
